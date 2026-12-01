@@ -1,0 +1,50 @@
+{
+ "file": "P3_Ecommerce_Purchase_Prediction_Dataset.xlsx",
+ "rows": 50000,
+ "best_hidden": "(32,)",
+ "best_alpha": 0.0001,
+ "kind": "bin",
+ "n_test": 7500,
+ "Logistic regression": {
+  "ROC_AUC": 0.7932061772571827,
+  "PR_AUC": 0.7708562078900273
+ },
+ "Neural network": {
+  "ROC_AUC": 0.7906781301872622,
+  "PR_AUC": 0.7658201203025814
+ },
+ "base_rate": 0.4769333333333333,
+ "threshold": 0.34,
+ "thr_05": {
+  "th": 0.5,
+  "precision": 0.7091172214182344,
+  "recall": 0.684931506849315,
+  "f1": 0.6968145620022753,
+  "tn": 2918,
+  "fp": 1005,
+  "fn": 1127,
+  "tp": 2450
+ },
+ "thr_f1": {
+  "th": 0.34,
+  "precision": 0.6356377390208027,
+  "recall": 0.8456807380486441,
+  "f1": 0.7257677543186181,
+  "tn": 2189,
+  "fp": 1734,
+  "fn": 552,
+  "tp": 3025
+ },
+ "importance": {
+  "Days_Since_Last_Purchase": 0.16427717360359856,
+  "Cart_Items": 0.040306948556624755,
+  "Bounce_Rate": 0.024061859448841382,
+  "Discount_Offered": 0.019544639298525367,
+  "Coupon_Used": 0.008703844730399224,
+  "Session_Duration": 0.008079396316119137,
+  "Product_Views": 0.0077819848545237266,
+  "Wishlist_Items": 0.006965815919831498,
+  "Pages_Viewed": 0.00539006006946432,
+  "Membership": 0.005110352730171486
+ }
+}

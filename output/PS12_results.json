@@ -1,0 +1,99 @@
+{
+ "file": "P12_Automotive_Driver_Risk_SYNTHETIC_Dataset.xlsx",
+ "rows": 10000,
+ "best_hidden": "(64, 32)",
+ "best_alpha": 0.0001,
+ "kind": "multi",
+ "n_test": 1500,
+ "Logistic regression": {
+  "accuracy": 0.6953333333333334,
+  "macro_F1": 0.6692605060330029,
+  "recall_by_class": {
+   "High": 0.6366666666666667,
+   "Low": 0.8386666666666667,
+   "Medium": 0.4955555555555556
+  }
+ },
+ "Neural network": {
+  "accuracy": 0.6746666666666666,
+  "macro_F1": 0.6455250589503395,
+  "recall_by_class": {
+   "High": 0.6266666666666667,
+   "Low": 0.824,
+   "Medium": 0.4577777777777778
+  }
+ },
+ "Logistic regression (balanced)": {
+  "accuracy": 0.6766666666666666,
+  "macro_F1": 0.6661495717111953,
+  "recall_by_class": {
+   "High": 0.72,
+   "Low": 0.7213333333333334,
+   "Medium": 0.5733333333333334
+  }
+ },
+ "Neural network (oversampled train)": {
+  "accuracy": 0.6146666666666667,
+  "macro_F1": 0.5882420486710865,
+  "recall_by_class": {
+   "High": 0.5766666666666667,
+   "Low": 0.736,
+   "Medium": 0.43777777777777777
+  }
+ },
+ "labels": [
+  "High",
+  "Low",
+  "Medium"
+ ],
+ "test_counts": {
+  "High": 300,
+  "Low": 750,
+  "Medium": 450
+ },
+ "report": {
+  "High": {
+   "precision": 0.7401574803149606,
+   "recall": 0.6266666666666667,
+   "f1-score": 0.6787003610108303,
+   "support": 300.0
+  },
+  "Low": {
+   "precision": 0.747279322853688,
+   "recall": 0.824,
+   "f1-score": 0.7837666455294864,
+   "support": 750.0
+  },
+  "Medium": {
+   "precision": 0.4916467780429594,
+   "recall": 0.4577777777777778,
+   "f1-score": 0.47410817031070196,
+   "support": 450.0
+  },
+  "accuracy": 0.6746666666666666,
+  "macro avg": {
+   "precision": 0.659694527070536,
+   "recall": 0.6361481481481482,
+   "f1-score": 0.6455250589503395,
+   "support": 1500.0
+  },
+  "weighted avg": {
+   "precision": 0.6691651909027239,
+   "recall": 0.6746666666666666,
+   "f1-score": 0.6698558460601199,
+   "support": 1500.0
+  }
+ },
+ "importance": {
+  "Driver_Distraction": 0.056796977952807824,
+  "Harsh_Braking": 0.049028388544249825,
+  "Speed_Variation": 0.04222535185658729,
+  "Following_Distance": 0.029930391117375787,
+  "Collision_Near_Miss": 0.023404034240064854,
+  "Fatigue_Index": 0.01953917950760773,
+  "Lane_Departures": 0.013073301683537064,
+  "Driver_Age": 0.0019560739282571847,
+  "Gender": 0.0011258963743275396,
+  "Fuel_Consumption": 0.0009507829676333346
+ }
+}

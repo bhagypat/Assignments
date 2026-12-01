@@ -1,0 +1,50 @@
+{
+ "file": "P4_Telecom_Customer_Churn_Dataset.xlsx",
+ "rows": 50000,
+ "best_hidden": "(32,)",
+ "best_alpha": 0.01,
+ "kind": "bin",
+ "n_test": 7500,
+ "Logistic regression": {
+  "ROC_AUC": 0.7627103743799366,
+  "PR_AUC": 0.7081996109860156
+ },
+ "Neural network": {
+  "ROC_AUC": 0.7568571035318242,
+  "PR_AUC": 0.7013819898866425
+ },
+ "base_rate": 0.4285333333333333,
+ "threshold": 0.32,
+ "thr_05": {
+  "th": 0.5,
+  "precision": 0.6531219028741329,
+  "recall": 0.6151213441194773,
+  "f1": 0.6335523153340811,
+  "tn": 3236,
+  "fp": 1050,
+  "fn": 1237,
+  "tp": 1977
+ },
+ "thr_f1": {
+  "th": 0.32,
+  "precision": 0.5595779892428631,
+  "recall": 0.8416303671437461,
+  "f1": 0.6722166998011928,
+  "tn": 2157,
+  "fp": 2129,
+  "fn": 509,
+  "tp": 2705
+ },
+ "importance": {
+  "Contract_Type": 0.11133965956990177,
+  "Competitor_Offer_Viewed": 0.03442931091151809,
+  "Tenure_Months": 0.022563807536568437,
+  "Network_Drop_Rate": 0.018940656702851454,
+  "Satisfaction_Score": 0.017530711794041177,
+  "Total_Bill": 0.013488617237739642,
+  "OTT_Subscription": 0.006153224653837053,
+  "Customer_Complaints": 0.005722558442243386,
+  "Auto_Payment": 0.005173855783628056,
+  "Customer_Service_Calls": 0.0021034653931834234
+ }
+}
