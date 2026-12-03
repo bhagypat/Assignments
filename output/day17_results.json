@@ -1,0 +1,109 @@
+{
+ "res": [
+  {
+   "model": "Scratch CNN (class design)",
+   "val_loss": 1.389,
+   "val_acc": 0.5,
+   "test_acc": 0.348
+  },
+  {
+   "model": "Frozen VGG16 + head",
+   "val_loss": 0.673,
+   "val_acc": 0.786,
+   "test_acc": 0.739
+  },
+  {
+   "model": "Fine-tuned VGG16 (last conv layer)",
+   "val_loss": 0.702,
+   "val_acc": 0.714,
+   "test_acc": 0.696
+  }
+ ],
+ "chosen": "Frozen VGG16 + head",
+ "test_acc": 0.7391304347826086,
+ "wilson": [
+  0.5352960945624944,
+  0.8745155411075103
+ ],
+ "cv_acc": 0.7982456140350878,
+ "cv_sd": 0.023195890515606655,
+ "n_test": 23,
+ "classes": [
+  "buildings",
+  "forest",
+  "glacier",
+  "mountain",
+  "sea",
+  "street"
+ ],
+ "per": {
+  "buildings": {
+   "precision": 0.6666666666666666,
+   "recall": 0.5,
+   "f1-score": 0.5714285714285714,
+   "support": 4.0
+  },
+  "forest": {
+   "precision": 0.75,
+   "recall": 1.0,
+   "f1-score": 0.8571428571428571,
+   "support": 3.0
+  },
+  "glacier": {
+   "precision": 0.75,
+   "recall": 0.75,
+   "f1-score": 0.75,
+   "support": 4.0
+  },
+  "mountain": {
+   "precision": 0.75,
+   "recall": 0.75,
+   "f1-score": 0.75,
+   "support": 4.0
+  },
+  "sea": {
+   "precision": 0.7142857142857143,
+   "recall": 1.0,
+   "f1-score": 0.8333333333333334,
+   "support": 5.0
+  },
+  "street": {
+   "precision": 1.0,
+   "recall": 0.3333333333333333,
+   "f1-score": 0.5,
+   "support": 3.0
+  }
+ },
+ "cv_conf": [
+  [
+   "glacier",
+   "mountain",
+   7
+  ],
+  [
+   "buildings",
+   "street",
+   3
+  ],
+  [
+   "mountain",
+   "glacier",
+   3
+  ],
+  [
+   "buildings",
+   "mountain",
+   2
+  ],
+  [
+   "mountain",
+   "sea",
+   2
+  ],
+  [
+   "sea",
+   "glacier",
+   2
+  ]
+ ]
+}
