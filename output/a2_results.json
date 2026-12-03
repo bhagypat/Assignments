@@ -1,0 +1,114 @@
+{
+ "dataset": "ETTh1",
+ "target": "OT",
+ "unit": "\u00b0C",
+ "interval": "1 hour",
+ "window": 24,
+ "batch": 128,
+ "epochs": 15,
+ "seeds": 1,
+ "rec": {
+  "Baseline (repeat last)": [
+   [
+    0.4448728427848121,
+    0.6493431502529473,
+    0.8298843078612791
+   ],
+   [
+    0.6591163513526829,
+    0.9457277723827124,
+    1.1813585502681228
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "RNN": [
+   [
+    0.7695958614349365,
+    0.8792192935943604,
+    1.0100964307785034
+   ],
+   [
+    1.0596798658370972,
+    1.1867868900299072,
+    1.3770252466201782
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "LSTM": [
+   [
+    0.6738627552986145,
+    0.8144501447677612,
+    0.9181205034255981
+   ],
+   [
+    0.9427841901779175,
+    1.1270685195922852,
+    1.269119143486023
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "GRU": [
+   [
+    0.658897876739502,
+    0.7504181861877441,
+    0.9154797792434692
+   ],
+   [
+    0.9008826017379761,
+    1.037713646888733,
+    1.2465884685516357
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ "answers": [
+  "**(a) Lowest MAE per step:** step 1: GRU (MAE 0.659 \u00b0C; RMSE ranking agrees); step 2: GRU (MAE 0.750 \u00b0C; RMSE ranking agrees); step 3: GRU (MAE 0.915 \u00b0C; RMSE ranking agrees). Only one seed was used, so differences between the networks cannot be judged.",
+  "**(b) Change in MAE versus the baseline (positive = better):** step 1: RNN -73.0%, LSTM -51.5%, GRU -48.1% (baseline MAE 0.445 \u00b0C); step 2: RNN -35.4%, LSTM -25.4%, GRU -15.6% (baseline MAE 0.649 \u00b0C); step 3: RNN -21.7%, LSTM -10.6%, GRU -10.3% (baseline MAE 0.830 \u00b0C).",
+  "**(c) Error from step 1 to step 3:** Baseline (repeat last): 0.445 -> 0.649 -> 0.830 \u00b0C; RNN: 0.770 -> 0.879 -> 1.010 \u00b0C; LSTM: 0.674 -> 0.814 -> 0.918 \u00b0C; GRU: 0.659 -> 0.750 -> 0.915 \u00b0C. Errors grow with the horizon for every method because the further ahead, the more can change. Example from the data: window ending 2018-03-15 18:00:00: last value 11.6 \u00b0C; the three actual values were 7.7, 2.3, 1.0 \u00b0C and the GRU predicted 12.0, 11.9, 11.8 \u00b0C."
+ ],
+ "n_train": 12194,
+ "n_val": 2613,
+ "n_test": 2611,
+ "acf": {
+  "1": 0.9923707396534863,
+  "12": 0.9249768728995912,
+  "24": 0.9224512940130695,
+  "48": 0.8711378924964507
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "target": "Close",
+ "window": 20,
+ "batch": 64,
+ "epochs": 20,
+ "seeds": 1,
+ "res": [
+  {
+   "method": "Baseline (previous day)",
+   "MAE": 139.3534685407366,
+   "RMSE": 208.1227845507715,
+   "MAE_sd": 0.0,
+   "RMSE_sd": 0.0,
+   "Bias": -11.118137904575908,
+   "MAE_vs_baseline_%": 0.0
+  },
+  {
+   "method": "RNN",
+   "MAE": 1884.3221435546875,
+   "RMSE": 1997.8233642578125,
+   "MAE_sd": 0.0,
+   "RMSE_sd": 0.0,
+   "Bias": -1884.3221435546875,
+   "MAE_vs_baseline_%": 1252.1889073064956
+  },
+  {
+   "method": "LSTM",
+   "MAE": 579.8912963867188,
+   "RMSE": 718.5242309570312,
+   "MAE_sd": 0.0,
+   "RMSE_sd": 0.0,
+   "Bias": -554.3860473632812,
+   "MAE_vs_baseline_%": 316.12979028017634
+  },
+  {
+   "method": "GRU",
+   "MAE": 349.3553771972656,
+   "RMSE": 410.7532653808594,
+   "MAE_sd": 0.0,
+   "RMSE_sd": 0.0,
+   "Bias": -322.2670593261719,
+   "MAE_vs_baseline_%": 150.69729577282826
+  }
+ ],
+ "res2": [
+  {
+   "method": "RNN (change target)",
+   "MAE": 143.2911415906493,
+   "RMSE": 212.98544032360022,
+   "MAE_sd": 0.0,
+   "RMSE_sd": 0.0,
+   "MAE_vs_baseline_%": 2.8256727953359873
+  },
+  {
+   "method": "LSTM (change target)",
+   "MAE": 138.39164618135902,
+   "RMSE": 207.81441278192978,
+   "MAE_sd": 0.0,
+   "RMSE_sd": 0.0,
+   "MAE_vs_baseline_%": -0.6902033867182911
+  },
+  {
+   "method": "GRU (change target)",
+   "MAE": 138.91944596270818,
+   "RMSE": 208.16653542346313,
+   "MAE_sd": 0.0,
+   "RMSE_sd": 0.0,
+   "MAE_vs_baseline_%": -0.31145444930317234
+  }
+ ],
+ "answers": [
+  "**(a) Lowest MAE:** GRU (MAE 349.4 points). RMSE gives the same ranking at the top. Full MAE order: GRU 349 < LSTM 580 < RNN 1884. Baseline MAE 139.4, RMSE 208.1. Average error (forecast minus actual): RNN -1884, LSTM -554, GRU -322 points, so the networks forecast systematically too low: the 2024 index is above anything they were trained on and they cannot extrapolate.",
+  "**(b) Improvement on the baseline:** none. All three models have a higher MAE than the baseline (RNN 1884, LSTM 580, GRU 349 vs 139).",
+  "**(c) Sharpest move:** 2024-06-04, Close went from 23264 to 21884 (-1379 points, -5.9%). Baseline forecast 23264 (error +1379); RNN: forecast 21317 (error -568), LSTM: forecast 22402 (error +517), GRU: forecast 22683 (error +799). None of the methods foresaw the fall from past prices alone. A network that looks close on this date is not showing skill if its forecasts are too low on every date (see the bias above): the market simply fell toward its already-low forecast.",
+  "**Extension:** with the change target the best model is LSTM (change target) (MAE 138.4), compared with the baseline's 139.4 (-0.7%). It beats the baseline."
+ ],
+ "n_train": 1714,
+ "n_val": 302,
+ "n_test": 224,
+ "above_train_max": 1.0,
+ "example": {
+  "inputs": [
+   "2023-12-01",
+   "2023-12-29"
+  ],
+  "target": "2024-01-01"
+ }
+}
