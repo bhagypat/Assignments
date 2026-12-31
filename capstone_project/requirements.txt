@@ -1,9 +1,7 @@
+# StayWise capstone (Group 15). Only tools used in class are listed.
 pandas>=2.0
 numpy>=1.24
 matplotlib>=3.7
-scikit-learn>=1.3
-xgboost>=2.0
-lightgbm>=4.0
-shap>=0.44
+scikit-learn>=1.3   # logistic regression, decision tree, random forest, gradient boosting, K-Means, PCA, permutation importance
 jupyter
 ipykernel
